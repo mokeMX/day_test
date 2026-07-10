@@ -1,0 +1,16 @@
+{
+  "configurations": [
+    {
+      "name": "Ubuntu (WSL)",
+      "compilerPath": "/usr/bin/gcc",
+      "intelliSenseMode": "linux-gcc-x64",
+      "cStandard": "c17",
+      "includePath": [
+        "${workspaceFolder}/**",
+        "/usr/include",
+        "/usr/include/x86_64-linux-gnu"
+      ]
+    }
+  ],
+  "version": 4
+}
